@@ -1,0 +1,2 @@
+Welcome to the Affluent-Syntax wiki!
+[Wiki Systax](https://www.atlassian.com/software/bitbucket/comparison/bitbucket-vs-github?gclid=d2e22bac71bb18ce6b9f4b31beb41078&gclsrc=3p.ds&&aceid={aceid}&adposition=&adgroup=1296324468597729&campaign=401487053&creative=&device=c&keyword=github%20download&matchtype=e&network=o&placement=&ds_kids=p60677391670&ds_e=MICROSOFT&ds_eid=700000001721835&ds_e1=GOOGLE&msclkid=d2e22bac71bb18ce6b9f4b31beb41078)
